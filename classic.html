@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mira Ram</title>
+<meta name="claude:search" content="Personal portfolio site for Mira Ram, a high school senior who builds things: an open-source 3D-printed prosthetic, competitive VEX robotics and computational biology research. A scrolling page with a live 3D model of a lattice prosthetic that prints itself, then breaks into particles and reforms for each project. Light bone background with ultramarine and coral, wide display type.">
+<meta name="description" content="Mira Ram builds things that matter: UnLIMBited Prosthetics, VEX robotics, computational biology research.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232a3bff'/%3E%3Cpath d='M7 23V9l9 9 9-9v14' fill='none' stroke='%23edefea' stroke-width='3.4' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/anybody-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<div id="hero-back">
+  <div class="fx" id="paint" aria-hidden="true"></div>
+  <div class="fx" id="rays" aria-hidden="true"></div>
+  <h1 id="name"><span>Mira</span><span>Ram</span></h1>
+</div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="grain" aria-hidden="true"></div>
+
+<nav class="nav" aria-label="Sections">
+  <a class="mark" href="#top">Mira Ram</a>
+  <a href="#about">About</a>
+  <a href="#unlimb">Work</a>
+  <a href="#skills">Skills</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<main>
+  <section class="hero" id="top">
+    <div class="say">
+      <p class="lead">I build things that matter.</p>
+      <p class="who">Senior at Monta Vista High School in Cupertino. Co-founder of UnLIMBited Prosthetics.</p>
+    </div>
+    <p class="hint">Click anywhere to spin the prosthetic. Scroll to take it apart.</p>
+  </section>
+
+  <section class="band right" id="about">
+    <div class="col">
+      <h2 class="reveal">Hi, I'm Mira.</h2>
+      <p class="big">I'm a 17-year-old senior in high school, and I love to build things.</p>
+      <p>I've built everything from open-source platforms to AI-assisted tools, and I'm most at home when the problem is hard and the stakes are real. Right now that means UnLIMBited Prosthetics, a project I co-founded to make custom 3D-printed lower-limb prosthetics free and accessible to amputees in low-income communities worldwide.</p>
+      <p>I'm drawn to healthcare and biomedical tech, but I love to solve all types of problems.</p>
+      <p class="soft">When I'm not building I'm hiking somewhere with no wifi, thinking about the next thing to build.</p>
+    </div>
+  </section>
+
+  <section class="band" id="unlimb">
+    <div class="col">
+      <p class="when">2025 to now</p>
+      <h2 class="reveal">UnLIMBited Prosthetics</h2>
+      <p class="big">An open-source, 3D-printable below-knee prosthetic, sized from a person's own measurements and printed by a volunteer near them.</p>
+      <p>A commercial lower-limb prosthetic costs $20,000 to $100,000, and growing children outgrow them again and again. I co-founded UnLIMBited and lead its design: a socket, a lattice pylon and a flexible foot, modelled in Onshape and refined with licensed prosthetists.</p>
+      <ul class="facts">
+        <li><b>60M+</b>people live with limb loss worldwide</li>
+        <li><b>3</b>licensed prosthetists reviewed the design</li>
+        <li><b>100</b>devices is the goal by the end of 2026</li>
+      </ul>
+      <p class="tools">Onshape CAD, 3D printing in PLA and TPU, biomechanics, platform design. Seed-funded by National Geographic's Global Talent Fund.</p>
+      <a class="btn" href="projects/unlimbited.html">Read the UnLIMBited case study</a>
+    </div>
+  </section>
+
+  <section class="band right" id="vex">
+    <div class="col">
+      <p class="when">2022 to now</p>
+      <h2 class="reveal">VEX competitive robotics</h2>
+      <p class="big">Team captain for three seasons, now solo skills programmer and programming lead.</p>
+      <p>I write the robot's autonomous runs in C++ with odometry position tracking, PID motion control and distance-sensor path correction. My latest path scored 97 points.</p>
+      <ul class="facts">
+        <li><b>1st</b>in our region</li>
+        <li><b>3rd</b>in California</li>
+        <li><b>11th</b>in the world</li>
+      </ul>
+      <p class="tools">C++, PID algorithms, odometry, engineering design, leadership.</p>
+      <a class="btn" href="projects/vex-robotics.html">Read about the robotics seasons</a>
+    </div>
+  </section>
+
+  <section class="band" id="research">
+    <div class="col">
+      <p class="when">2025 to 2026</p>
+      <h2 class="reveal">Designing an inhibitor</h2>
+      <p class="big">A small molecule aimed at the place where two proteins, SR-B1 and DOCK4, meet.</p>
+      <p>Blocking that interaction is a possible way to reduce inflammation-driven atherosclerosis. I was one of the students selected from 150 applicants, and built the computational pipeline: structure prediction, docking and molecular dynamics.</p>
+      <ul class="facts">
+        <li><b>1 of 150</b>applicants selected</li>
+        <li><b>2</b>target proteins, one binding interface</li>
+      </ul>
+      <p class="tools">UCSF ChimeraX, PyMOL, AutoDock Vina, AlphaFold, GROMACS.</p>
+      <a class="btn" href="projects/research.html">Read about the research</a>
+    </div>
+  </section>
+
+  <section class="band right" id="earlier">
+    <div class="col">
+      <h2 class="reveal">Twelve years of viola, and what came with it</h2>
+      <ol class="earlier">
+        <li><span class="yr">2013</span><div><h3>Viola, private lessons</h3><p>Twelve years and counting, building technique and expressive range on the instrument.</p></div></li>
+        <li><span class="yr">2019</span><div><h3>MVHS and San Jose Youth Symphony</h3><p>Violist across six ensembles, from String Orchestra up to Philharmonic.</p></div></li>
+        <li><span class="yr">2022</span><div><h3>Boost Robotics</h3><p>Team, program and project lead at a nonprofit that has mentored 200+ teams through their first robotics season.</p></div></li>
+        <li><span class="yr">2023</span><div><h3>Google Girl Powered workshop</h3><p>Keynote speaker at the VEX robotics workshop, speaking to hundreds of young women about robotics and STEM.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="skills" id="skills">
+    <h2 class="reveal">What I work with</h2>
+    <p class="intro soft">Four toolkits, one for each kind of problem.</p>
+    <div class="drum" aria-hidden="true">
+      <div class="ring-wrap"><span class="label">Programming and engineering</span><div class="ring" data-words='["C++","Java","PID algorithms","Odometry tracking","Onshape CAD","3D printing"]'></div></div>
+      <div class="ring-wrap"><span class="label">Computational biology</span><div class="ring" data-words='["UCSF ChimeraX","PyMOL","AutoDock Vina","AlphaFold","GROMACS","AMBER","ColabFold"]'></div></div>
+      <div class="ring-wrap"><span class="label">Design and productivity</span><div class="ring" data-words='["UI/UX design","Canva","PowerPoint","Word","Excel","Website content"]'></div></div>
+      <div class="ring-wrap"><span class="label">Research and clinical</span><div class="ring" data-words='["Bibliometric research","Literature review","Data analysis","Clinical skills","Medical research design","Biostatistics"]'></div></div>
+    </div>
+    <div class="skills-plain">
+      <h3>Programming and engineering</h3><p>C++, Java, PID algorithms, odometry tracking, CAD in Onshape, 3D printing.</p>
+      <h3>Computational biology</h3><p>UCSF ChimeraX, PyMOL, AutoDock Vina, AlphaFold, GROMACS, AMBER, ColabFold.</p>
+      <h3>Design and productivity</h3><p>UI/UX design, Canva, PowerPoint, Word, Excel, website content management.</p>
+      <h3>Research and clinical</h3><p>Bibliometric research, literature review, data analysis, clinical skills, medical research design, biostatistics.</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2 class="reveal">Let's work together.</h2>
+    <p class="big">Have a project in mind or just want to chat? I'd love to hear from you.</p>
+    <div class="ways">
+      <a class="btn" href="mailto:mira.ram2020@gmail.com">Email Mira</a>
+      <a class="btn line" href="https://www.linkedin.com/in/mira-ram-profile">Open LinkedIn</a>
+    </div>
+    <address>mira.ram2020@gmail.com<br>Cupertino, California</address>
+  </section>
+</main>
+
+<footer>
+  <span>© 2026 Mira Ram</span>
+  <span><a href="https://www.unlimbitedprosthetics.com/">unlimbitedprosthetics.com</a></span>
+</footer>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
