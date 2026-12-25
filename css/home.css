@@ -254,10 +254,11 @@ a { color: inherit; }
 
 @media (max-width: 860px) {
   .intro .col { margin-left: 0; font-size: 14px; } .intro h1, .intro h2 { font-size: 14px; }
-  .name { font-size: min(25.5vw, 30svh); justify-content: flex-start; padding-top: 15svh; }
+  .name { font-size: min(23.6vw, 30svh); justify-content: flex-start; padding-top: 15svh; }
   .hud p { font-size: 9.5px; } .hud .bl, .hud .br { bottom: calc(var(--pad) + 4px); }
   .msg .sig { font-size: clamp(76px, 25vw, 130px); }
-  .cover { grid-template-columns: 1fr; } .vert { writing-mode: horizontal-tb; transform: none; position: static; font-size: 23vw; }
+  .cover { grid-template-columns: 1fr; } .vert { writing-mode: horizontal-tb; transform: none; position: static; font-size: 18.5vw; max-width: 100%; overflow: hidden; }
+  .editions, .cover { overflow-x: clip; max-width: 100vw; }
   .trio { grid-template-columns: 1fr; } .map text { font-size: 26px; } .map text.t { font-size: 18px; }
   .ed-body { grid-template-columns: 1fr; } .side { display: none; }
   .cards, .people, .defs.two { grid-template-columns: 1fr; } .notes { grid-template-columns: repeat(2, 1fr); }

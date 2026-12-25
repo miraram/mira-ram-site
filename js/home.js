@@ -17,7 +17,7 @@ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const ride = $('#ride'), hero = $('#hero'), sig = $('#sig'), lab = $('.msg .lab'), words = $$('.msg .say span'), nameSpans = $$('.name span');
 const tunnelCv = $('#tunnel');
 const editions = $('#work'), bar = $('#bar'), chapters = $$('.chapter'), cover = $('.cover'), side = $$('.side a'), body = $('.ed-body'), stage = $('.chapters');
-if (matchMedia('(hover: none)').matches) $('.hint-m').textContent = 'Touch to reveal';
+if (matchMedia('(hover: none)').matches) { $('.hint-m').textContent = 'Touch to reveal'; const tp = $('.tap'); if (tp) tp.textContent = 'Tap the plane'; }
 safe(() => grain($('#grain'), { amount: 0.9, size: 260, scale: 1.3 }), 'Grain');
 
 const portrait = safe(() => createPortrait($('#portrait')), 'Portrait');
