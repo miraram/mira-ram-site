@@ -401,3 +401,6 @@ const io = new IntersectionObserver((list) => list.forEach((en) => {
   if (box.scene3d) box.scene3d.active = en.isIntersecting;
 }), { rootMargin: '120px' });
 $$('.live').forEach((el) => io.observe(el));
+
+// the name in the top-left corner always returns to the very start
+for (const a of document.querySelectorAll('a.home')) a.addEventListener('click', (e) => { e.preventDefault(); history.replaceState(null, '', location.pathname); scrollTo({ top: 0, behavior: 'instant' }); });

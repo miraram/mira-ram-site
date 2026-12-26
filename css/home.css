@@ -266,3 +266,5 @@ a { color: inherit; }
   .themes { bottom: calc(var(--pad) + 46px); } .themes span { display: none; }
   .foot { grid-template-columns: 1fr; } .foot span + span { grid-column: 1; } .ed-foot a:last-child { margin-left: 0; }
 }
+.hud .tl { pointer-events: auto; z-index: 4; } .hud .tl a { color: inherit; text-decoration: none; cursor: pointer; display: block; }
+.links a:not([href]) { cursor: default; pointer-events: none; }
