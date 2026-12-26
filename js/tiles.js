@@ -169,7 +169,7 @@ export async function buildAtlas({ cols = 8, rows = 7, cell = 384 } = {}) {
     () => music(t, S, K.cream, K.ink, 3), () => slicer(t, S), () => browser(t, S, false), () => dots(t, S, true, 21),
     () => specimen(t, S, '11th', 'IN THE WORLD', K.white, K.red, true), () => card(t, S, K.purple, '#fff', 'Dragon Skin 20', 'socket liner · 6 mm'), () => editor(t, S, ODOM, 'odometry.hpp'), () => form(t, S),
     () => wave(t, S), () => doc(t, S, ['Clinician notes:', 'socket trimlines'], 15, legFig), () => chart(t, S, true, false), () => card(t, S, K.blue, '#fff', 'Onshape', 'parametric assembly v3'),
-    () => gyroid(t, S, K.white, '#111111', 15, 0.6), () => terminal(t, S, VINA, '#d6d8dc'), () => specimen(t, S, '1/150', 'APPLICANTS SELECTED', K.paper, K.ink), () => cad(t, S, true),
+    () => gyroid(t, S, K.white, '#111111', 15, 0.6), () => terminal(t, S, VINA, '#d6d8dc'), () => specimen(t, S, 'SR-B1', 'DOCK4 · BINDING INTERFACE', K.paper, K.ink), () => cad(t, S, true),
     () => phone(t, S), () => sines(t, S), () => card(t, S, K.orange, K.ink, 'MakerNexus', 'print queue · bay 4'), () => doc(t, S, ['A parametric below-knee', 'prosthetic for local', 'fabrication'], 31),
     () => music(t, S, K.black, '#f1f1ef', 17), () => chart(t, S, false, true), () => specimen(t, S, '60M', 'PEOPLE WITH LIMB LOSS', K.black, K.yellow), () => fieldMap(t, S, 0.7, true),
     () => ribbon(t, S, 47, '#07080c'), () => card(t, S, K.pink, K.ink, 'Boost Robotics', '200+ teams'), () => browser(t, S, true), () => dots(t, S, false, 5),
