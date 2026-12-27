@@ -404,3 +404,16 @@ $$('.live').forEach((el) => io.observe(el));
 
 // the name in the top-left corner always returns to the very start
 for (const a of document.querySelectorAll('a.home')) a.addEventListener('click', (e) => { e.preventDefault(); history.replaceState(null, '', location.pathname); scrollTo({ top: 0, behavior: 'instant' }); });
+
+// ---- the loop: past the last section the first page rises again, and landing on it returns to the real start ----
+{
+  const loop = document.createElement('div'); loop.className = 'loop'; loop.id = 'loop'; loop.setAttribute('aria-hidden', 'true'); loop.inert = true;
+  const copy = $('#intro').cloneNode(true); copy.removeAttribute('id'); loop.append(copy);
+  $('#work').after(loop);
+  let armed = true;
+  addEventListener('scroll', () => {
+    const top = loop.getBoundingClientRect().top;
+    if (top > innerHeight * 0.5) armed = true;
+    else if (armed && top <= 1 && loop.offsetHeight) { armed = false; scrollTo({ top: 0, behavior: 'instant' }); }
+  }, { passive: true });
+}

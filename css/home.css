@@ -268,3 +268,6 @@ a { color: inherit; }
 }
 .hud .tl { pointer-events: auto; z-index: 4; } .hud .tl a { color: inherit; text-decoration: none; cursor: pointer; display: block; }
 .links a:not([href]) { cursor: default; pointer-events: none; }
+/* the end of the site is a copy of its first page; reaching it jumps to the real one, so the site loops */
+.loop { position: relative; z-index: 4; height: calc(100svh + 2px); overflow: hidden; background: var(--white); }
+.loop .intro { min-height: 100%; } .locked .loop { display: none; }
